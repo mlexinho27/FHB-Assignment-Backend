@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Code auschecken
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Image-Namen (Kleinschreibung) vorbereiten
         id: image
